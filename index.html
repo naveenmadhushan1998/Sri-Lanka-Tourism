@@ -4,24 +4,26 @@
 <meta charset="UTF-8">
 <meta name="viewport" content="width=device-width, initial-scale=1.0">
 <meta name="description" content="Discover the beauty, culture and adventures of Sri Lanka.">
+<meta name="theme-color" content="#17271c">
 <title>Discover Sri Lanka | Travel & Explore</title>
 <link rel="preconnect" href="https://fonts.googleapis.com">
 <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
 <link href="https://fonts.googleapis.com/css2?family=Oswald:wght@400;500;600;700&family=Poppins:wght@300;400;500;600&display=swap" rel="stylesheet">
 <link rel="stylesheet" href="style.css">
+<link rel="stylesheet" href="leaf-fall.css">
 </head>
 <body>
+<div class="leaf-layer" id="leafLayer" aria-hidden="true"></div>
 <section class="hero" id="home">
 <header class="navbar">
-<a href="index.html" class="brand-logo"><img src="./images/Lanka-Dweepa-Logo.png" alt="Lanka Dweepa"></a>
-<nav class="nav-links" id="navLinks"><a href="#home">Home</a><a href="#discover">Discover</a><a href="#history">History</a><a href="#events">Events</a><a href="#blogs">Blogs</a><a href="#interests">Interests</a><a href="#media">Media</a></nav>
-<a href="#discover" class="search-link">Search ⌕</a>
-<button class="menu-toggle" id="menuToggle" aria-label="Toggle navigation">☰</button>
+<a href="#home" class="brand-logo"><img src="./images/Lanka-Dweepa-Logo.png" alt="Lanka Dweepa"></a>
+<nav class="nav-links" id="navLinks"><a href="#home">Home</a><a href="#discover">Discover</a><a href="#history">History</a><a href="events.html">Events</a><a href="#blogs">Stories</a><a href="contactus.html">Contact</a></nav>
+<a href="#discover" class="search-link">Search <span aria-hidden="true">⌕</span></a>
+<button class="menu-toggle" id="menuToggle" aria-label="Toggle navigation" aria-expanded="false">☰</button>
 </header>
 <div class="hero-content">
-<div class="hero-text"><h1>WELCOME<br>TO SRI LANKA</h1><p>Discover an island filled with breathtaking landscapes, rich culture, golden beaches and unforgettable adventures. Experience the warmth of Sri Lankan hospitality.</p><a href="#discover" class="btn btn-light">Explore</a></div>
-<div class="destination-area">
-<div class="destination-track" id="destinationTrack">
+<div class="hero-text"><span class="hero-kicker">THE PEARL OF THE INDIAN OCEAN</span><h1>WELCOME<br>TO SRI LANKA</h1><p>Discover an island filled with breathtaking landscapes, rich culture, golden beaches and unforgettable adventures. Experience the warmth of Sri Lankan hospitality.</p><a href="#discover" class="btn btn-light">Explore the island <span>↗</span></a></div>
+<div class="destination-area"><div class="destination-track" id="destinationTrack">
 <article class="destination-card" style="--card-image: url('./images/Golden Sunset Over Tropical Boat Cove.png');"><div class="card-info"><h3>MIRISSA</h3><p>Relax on beautiful tropical beaches.</p></div></article>
 <article class="destination-card" style="--card-image: url('./images/Sigiriya Rock Fortress Above the Forest.png');"><div class="card-info"><h3>SIGIRIYA</h3><p>Discover ancient wonders and heritage.</p></div></article>
 <article class="destination-card" style="--card-image: url('./images/Cargills Colombo Colonial Landmark.png');"><div class="card-info"><h3>COLOMBO</h3><p>Explore the vibrant capital city.</p></div></article>
@@ -30,31 +32,23 @@
 <article class="destination-card" style="--card-image: url('./images/Twilight Reflections at Kandy Temple.png');"><div class="card-info"><h3>KANDY</h3><p>Explore sacred heritage beside Kandy Lake.</p></div></article>
 <article class="destination-card" style="--card-image: url('./images/Golden Sunset Over Galle Fort.png');"><div class="card-info"><h3>GALLE</h3><p>Walk through the historic coastal fort.</p></div></article>
 <article class="destination-card" style="--card-image: url('./images/Sunlit Tea Terraces and Misty Hills.png');"><div class="card-info"><h3>NUWARA ELIYA</h3><p>Enjoy cool weather and lush tea country.</p></div></article>
-<article class="destination-card" style="--card-image: url('./images/Golden Hour Leopard Safari.png');"><div class="card-info"><h3>YALA</h3><p>Experience unforgettable wildlife safaris.</p></div></article>
-<article class="destination-card" style="--card-image: url('./images/Tropical Coastal Village and Lagoon.png');"><div class="card-info"><h3>TRINCOMALEE</h3><p>Discover clear beaches and coastal lagoons.</p></div></article>
-<article class="destination-card" style="--card-image: url('./images/Golden Sunset Surf Ride.png');"><div class="card-info"><h3>ARUGAM BAY</h3><p>Enjoy world-famous surf and beach life.</p></div></article>
-<article class="destination-card" style="--card-image: url('./images/Vibrant White Stupa and Colorful Flags.png');"><div class="card-info"><h3>ANURADHAPURA</h3><p>Discover sacred stupas and ancient history.</p></div></article>
-<article class="destination-card" style="--card-image: url('./images/Ancient Buddha Rock Shrine in Sunlight.png');"><div class="card-info"><h3>POLONNARUWA</h3><p>Explore remarkable ancient monuments.</p></div></article>
-<article class="destination-card" style="--card-image: url('./images/Ornate Golden Temple Gopuram Entrance.png');"><div class="card-info"><h3>JAFFNA</h3><p>Experience the north's unique culture and heritage.</p></div></article>
-<article class="destination-card" style="--card-image: url('./images/Sunset Trains Beneath Lotus Tower.png');"><div class="card-info"><h3>COLOMBO LOTUS TOWER</h3><p>See the city skyline at sunset.</p></div></article>
-</div>
-<div class="slider-controls"><button id="destinationPrev" aria-label="Previous destination">←</button><button id="destinationNext" aria-label="Next destination">→</button></div>
-</div>
+</div><div class="slider-controls"><button id="destinationPrev" aria-label="Previous destination">←</button><button id="destinationNext" aria-label="Next destination">→</button></div></div>
 </div>
 </section>
-<section class="explore-section" id="discover">
-<div class="experience-area"><div class="experience-track" id="experienceTrack">
+<section class="explore-section" id="discover"><div class="experience-area"><div class="experience-track" id="experienceTrack">
 <article class="experience-card"><img src="./images/Confetti-Lit Concert Crowd.png" alt="Live concert crowd and festive atmosphere"><div class="experience-info"><h3>FESTIVE</h3><p>Experience Sri Lanka's vibrant festivals, music and culture.</p></div></article>
 <article class="experience-card"><img src="./images/Sri Lanka Whitewater Rafting Team.png" alt="Whitewater rafting adventure in Sri Lanka"><div class="experience-info"><h3>THRILLS</h3><p>Discover exciting adventures across the island.</p></div></article>
 <article class="experience-card"><img src="./images/Sunset Elephants on the Savanna.png" alt="Wild elephants at sunset in Sri Lanka"><div class="experience-info"><h3>WILD</h3><p>Get closer to Sri Lanka's incredible wildlife.</p></div></article>
 <article class="experience-card"><img src="./images/Golden Train Over Tea Terraces.png" alt="Blue train crossing a stone viaduct through Sri Lanka's green tea hills"><div class="experience-info"><h3>SCENIC JOURNEYS</h3><p>Enjoy breathtaking train rides through misty tea country.</p></div></article>
 <article class="experience-card"><img src="./images/Tropical Bay Paradise from Above.png.jpeg" alt="Aerial view of a tropical Sri Lankan bay with turquoise water"><div class="experience-info"><h3>COASTAL ESCAPES</h3><p>Discover turquoise waters and beautiful tropical beaches.</p></div></article>
 <article class="experience-card"><img src="./images/Sigiriya Fortress at Golden Sunrise.png" alt="Aerial view of Sigiriya Rock Fortress at golden sunrise"><div class="experience-info"><h3>ANCIENT WONDERS</h3><p>Explore the history and beauty of the Sigiriya rock fortress.</p></div></article>
-</div><div class="experience-controls"><button id="experiencePrev" aria-label="Previous experience">←</button><button id="experienceNext" aria-label="Next experience">→</button></div></div>
-<div class="explore-content"><span class="eyebrow">DISCOVER THE BEAUTY</span><h2>EXPLORE<br>THE ISLAND</h2><p>Each place, and each smile in Sri Lanka has a story to tell. We have so much to share with you, so come along to our island in paradise!</p><a href="#history" class="btn btn-dark">Explore More</a></div>
-</section>
-<section class="coming-section" id="history"><p>MORE TO DISCOVER</p><h2>YOUR JOURNEY STARTS HERE.</h2></section>
-<footer><p>© 2026 Discover Sri Lanka. All Rights Reserved.</p></footer>
+</div><div class="experience-controls"><button id="experiencePrev" aria-label="Previous experience">←</button><button id="experienceNext" aria-label="Next experience">→</button></div></div><div class="explore-content"><span class="eyebrow">DISCOVER THE BEAUTY</span><h2>EXPLORE<br>THE ISLAND</h2><p>Each place, and each smile in Sri Lanka has a story to tell. Come along to our island in paradise.</p><a href="#history" class="btn btn-dark">Explore more <span>↗</span></a></div></section>
+<section class="story-section" id="history"><div class="section-heading"><span class="eyebrow">A LAND OF STORIES</span><h2>ONE ISLAND.<br><em>ENDLESS</em> MEMORIES.</h2></div><div class="story-grid"><article><span class="story-number">01</span><h3>Ancient roots</h3><p>Walk among sacred cities, timeless temples and remarkable monuments shaped by thousands of years of island history.</p></article><article><span class="story-number">02</span><h3>Living culture</h3><p>Meet warm-hearted people, taste unforgettable flavours and experience traditions that are still alive today.</p></article><article><span class="story-number">03</span><h3>Wild by nature</h3><p>From misty mountains to turquoise seas, Sri Lanka brings extraordinary landscapes together in one small island.</p></article></div></section>
+<section class="events-section" id="events"><div><span class="eyebrow">PLAN YOUR MOMENT</span><h2>FIND YOUR<br>NEXT ADVENTURE</h2></div><div class="event-list"><a href="events.html#whale-watching"><span>01</span><strong>Beach escapes</strong><small>Mirissa · Trincomalee · Arugam Bay</small><b>↗</b></a><a href="events.html#tea-trails"><span>02</span><strong>Hill country</strong><small>Ella · Kandy · Nuwara Eliya</small><b>↗</b></a><a href="events.html#elephant-gathering"><span>03</span><strong>Wild encounters</strong><small>Yala · Udawalawe · Minneriya</small><b>↗</b></a></div></section>
+<section class="quote-section" id="blogs"><p>“A little island with a giant heart.”</p><span>— YOUR SRI LANKAN STORY STARTS HERE</span></section>
+<section class="coming-section" id="contact"><p>MORE TO DISCOVER</p><h2>YOUR JOURNEY STARTS HERE.</h2><a href="contactus.html" class="btn btn-light">Start planning <span>↗</span></a></section>
+<footer><p>© 2026 Discover Sri Lanka. All Rights Reserved.</p><a href="#home">Back to top ↑</a></footer>
 <script src="script.js"></script>
+<script src="leaf-fall.js"></script>
 </body>
 </html>
