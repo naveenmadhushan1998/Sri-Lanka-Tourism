@@ -25,22 +25,19 @@ function setupSlider(track, nextButton, prevButton) {
 
     function updateSlider() {
         const step = getStep();
-        const maxIndex = Math.max(0, track.children.length - 1);
+        const maxScroll = Math.max(0, track.scrollWidth - track.parentElement.clientWidth);
+        const maxIndex = step ? Math.max(0, Math.ceil(maxScroll / step)) : 0;
 
         currentIndex = Math.min(currentIndex, maxIndex);
-
-        const maxScroll = Math.max(
-            0,
-            track.scrollWidth - track.parentElement.clientWidth
-        );
-
         const position = Math.min(currentIndex * step, maxScroll);
 
         track.style.transform = `translateX(-${position}px)`;
     }
 
     nextButton.addEventListener("click", () => {
-        const maxIndex = track.children.length - 1;
+        const step = getStep();
+        const maxScroll = Math.max(0, track.scrollWidth - track.parentElement.clientWidth);
+        const maxIndex = step ? Math.ceil(maxScroll / step) : 0;
 
         currentIndex = currentIndex >= maxIndex ? 0 : currentIndex + 1;
 
@@ -48,7 +45,9 @@ function setupSlider(track, nextButton, prevButton) {
     });
 
     prevButton.addEventListener("click", () => {
-        const maxIndex = track.children.length - 1;
+        const step = getStep();
+        const maxScroll = Math.max(0, track.scrollWidth - track.parentElement.clientWidth);
+        const maxIndex = step ? Math.ceil(maxScroll / step) : 0;
 
         currentIndex = currentIndex <= 0 ? maxIndex : currentIndex - 1;
 
@@ -65,6 +64,7 @@ setupSlider(experienceTrack, experienceNext, experiencePrev);
 
 menuToggle.addEventListener("click", () => {
     navLinks.classList.toggle("active");
+    menuToggle.setAttribute("aria-expanded", navLinks.classList.contains("active"));
 });
 
 navLinks.querySelectorAll("a").forEach(link => {
