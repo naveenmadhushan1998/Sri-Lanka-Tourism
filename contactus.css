@@ -11,6 +11,9 @@ a { color: inherit; text-decoration: none; }
 .back-link span { display: inline-block; margin-right: 10px; font-size: 18px; transition: .3s; }
 .back-link:hover { color: white; }
 .back-link:hover span { transform: translateX(-5px); }
+.contact-links { display:flex; gap:24px; font-size:11px; color:rgba(255,255,255,.72); }
+.contact-links a { transition:.3s; }
+.contact-links a:hover { color:white; }
 .contact-layout { width: 84%; max-width: 1180px; margin: 25px auto 0; display: grid; grid-template-columns: 1fr .92fr; gap: 85px; align-items: center; padding-bottom: 90px; }
 .eyebrow { color: var(--sage); font-size: 10px; letter-spacing: 3px; }
 .contact-intro h1 { font-family: 'Oswald', sans-serif; font-size: clamp(48px, 6vw, 83px); line-height: .99; margin: 20px 0 25px; }
@@ -36,4 +39,5 @@ input:focus, select:focus, textarea:focus { border-color: var(--forest); box-sha
 .contact-footer { min-height: 67px; padding: 20px 8%; background: #101c14; color: #9aa399; display: flex; justify-content: space-between; align-items: center; font-size: 10px; }
 .contact-footer a { color: var(--sage); }
 @media (max-width: 800px) { .contact-layout { grid-template-columns: 1fr; gap: 50px; margin-top: 15px; } .contact-intro h1 { font-size: 58px; } .form-card { padding: 32px 25px; } }
+@media (max-width: 800px) { .contact-links { display:none; } }
 @media (max-width: 500px) { .contact-nav, .contact-layout { width: 88%; } .contact-nav { height: 85px; } .brand-logo { width: 145px; } .brand-logo img { width: 160px; height: 90px; } .back-link { font-size: 10px; } .form-row { grid-template-columns: 1fr; } .contact-footer { flex-direction: column; gap: 10px; } }
