@@ -10,6 +10,7 @@ html { scroll-behavior: smooth; }
 body { font-family: 'Poppins', sans-serif; background: var(--forest); color: var(--text); }
 a { text-decoration: none; color: inherit; }
 button { font: inherit; }
+::selection { background: #d6e3c8; color: var(--deep-green); }
 
 /* HERO */
 .hero {
@@ -82,6 +83,7 @@ button { font: inherit; }
 }
 
 .hero-text { width: 42%; max-width: 480px; z-index: 2; }
+.hero-kicker { display: block; color: #c5d6b7; font-size: 10px; letter-spacing: 3px; margin-bottom: 18px; }
 .hero-text h1 {
     font-family: 'Oswald', sans-serif;
     font-size: clamp(45px, 5vw, 76px);
@@ -109,6 +111,7 @@ button { font: inherit; }
 }
 .btn-light { background: rgba(255,255,255,.18); backdrop-filter: blur(8px); color: white; }
 .btn-light:hover { background: white; color: var(--deep-green); }
+.btn span { margin-left: 12px; font-size: 16px; line-height: 1; }
 
 /* DESTINATION CARDS */
 .destination-area {
@@ -239,6 +242,31 @@ button { font: inherit; }
 .coming-section p { font-size: 11px; letter-spacing: 4px; color: #b9cba9; }
 .coming-section h2 { font-family: 'Oswald', sans-serif; font-size: clamp(30px, 5vw, 55px); margin-top: 15px; }
 footer { padding: 25px; text-align: center; font-size: 11px; background: #101c14; color: #aaa; }
+footer { display: flex; justify-content: space-between; align-items: center; padding: 22px 8%; }
+footer a { color: #c5d6b7; transition: .3s; }
+footer a:hover { color: white; }
+
+/* STORY + PLANNING SECTIONS */
+.story-section { padding: 110px 8%; background: #eef0e9; color: var(--deep-green); }
+.section-heading { display: flex; justify-content: space-between; align-items: end; gap: 30px; margin-bottom: 65px; }
+.section-heading h2, .events-section h2 { font-family: 'Oswald', sans-serif; font-size: clamp(44px, 6vw, 78px); line-height: .98; letter-spacing: -.5px; }
+.section-heading h2 em { color: #829777; font-style: normal; }
+.story-grid { display: grid; grid-template-columns: repeat(3, 1fr); gap: 1px; background: #cbd2c6; }
+.story-grid article { background: #eef0e9; padding: 30px 28px 20px; min-height: 210px; }
+.story-number { color: #829777; font-family: 'Oswald', sans-serif; font-size: 17px; }
+.story-grid h3 { font-family: 'Oswald', sans-serif; text-transform: uppercase; font-size: 27px; margin: 27px 0 10px; }
+.story-grid p { color: #687366; font-size: 12px; line-height: 1.8; max-width: 310px; }
+.events-section { padding: 105px 8%; background: #dce5d5; color: var(--deep-green); display: grid; grid-template-columns: 42% 58%; gap: 50px; align-items: center; }
+.event-list { border-top: 1px solid #aab8a5; }
+.event-list a { display: grid; grid-template-columns: 45px 1fr 1.4fr 25px; gap: 15px; align-items: center; padding: 22px 0; border-bottom: 1px solid #aab8a5; transition: .3s; }
+.event-list a:hover { padding-left: 12px; color: #657c5c; }
+.event-list span, .event-list small { color: #71816d; font-size: 10px; }
+.event-list strong { font-family: 'Oswald', sans-serif; text-transform: uppercase; font-size: 22px; font-weight: 500; }
+.event-list b { font-size: 19px; font-weight: 400; text-align: right; }
+.quote-section { padding: 105px 8%; background: var(--deep-green); text-align: center; }
+.quote-section p { font-family: 'Oswald', sans-serif; font-size: clamp(34px, 5vw, 65px); line-height: 1.1; }
+.quote-section span { display: block; color: #b9cba9; font-size: 10px; letter-spacing: 3px; margin-top: 25px; }
+.coming-section .btn { margin-top: 28px; }
 
 /* RESPONSIVE */
 @media (max-width: 900px) {
@@ -286,9 +314,20 @@ footer { padding: 25px; text-align: center; font-size: 11px; background: #101c14
     }
     .hero-text { width: 100%; }
     .hero-text h1 { font-size: 52px; }
+    .hero-kicker { font-size: 8px; letter-spacing: 2px; }
     .destination-area { width: 100%; }
     .destination-card { flex-basis: 58%; height: 220px; }
     .explore-section { padding: 60px 6%; }
     .experience-card { flex-basis: 48%; height: 240px; }
     .experience-card:nth-child(2) { height: 260px; }
+    .section-heading { display: block; margin-bottom: 35px; }
+    .section-heading h2 { margin-top: 18px; }
+    .story-section, .events-section { padding: 70px 6%; }
+    .story-grid, .events-section { grid-template-columns: 1fr; }
+    .story-grid article { min-height: auto; padding: 25px 20px; }
+    .event-list a { grid-template-columns: 30px 1fr 20px; }
+    .event-list small { grid-column: 2; }
+    .event-list b { grid-column: 3; grid-row: 1 / span 2; }
+    .quote-section { padding: 75px 6%; }
+    footer { flex-direction: column; gap: 12px; }
 }
