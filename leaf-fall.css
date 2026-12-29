@@ -1,0 +1,7 @@
+.leaf-layer { position: fixed; inset: 0; z-index: 20; pointer-events: none; overflow: hidden; }
+.falling-leaf { --leaf-color: #b9cba9; position: absolute; top: -35px; left: 0; width: 13px; height: 8px; opacity: .55; background: var(--leaf-color); border-radius: 100% 0 100% 0; filter: blur(.1px); animation: leaf-fall var(--fall-time) linear var(--fall-delay) infinite; }
+.falling-leaf::after { content: ''; position: absolute; width: 1px; height: 12px; left: 6px; top: -2px; background: rgba(32,58,40,.45); transform: rotate(-42deg); transform-origin: bottom; }
+.falling-leaf:nth-child(3n) { width: 10px; height: 7px; --leaf-color: #8fa67e; opacity: .42; }
+.falling-leaf:nth-child(4n) { width: 16px; height: 9px; --leaf-color: #d5dfc9; opacity: .3; }
+@keyframes leaf-fall { 0% { transform: translate3d(0, -40px, 0) rotate(15deg); } 25% { margin-left: 55px; transform: translate3d(0, 25vh, 0) rotate(125deg); } 50% { margin-left: -25px; transform: translate3d(0, 53vh, 0) rotate(235deg); } 75% { margin-left: 70px; transform: translate3d(0, 78vh, 0) rotate(310deg); } 100% { margin-left: -20px; transform: translate3d(0, 112vh, 0) rotate(420deg); } }
+@media (prefers-reduced-motion: reduce) { .falling-leaf { animation: none; display: none; } }
