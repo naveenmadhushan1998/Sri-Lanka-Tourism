@@ -79,5 +79,11 @@ button, input, select, textarea { font:inherit; }
 .contact-strip p { color:#b5c5af; font-size:11px; max-width:420px; line-height:1.7; }
 footer { padding:22px 8%; background:#101c14; color:#9aa399; display:flex; justify-content:space-between; font-size:10px; }
 footer a { color:var(--sage); }
+.packages-page .card-grid > article.info-card:nth-of-type(1) .card-image { --card-image:url('./images/Golden Sunset Over Galle Fort.png') !important; }
+.packages-page .card-grid > article.info-card:nth-of-type(2) .card-image { --card-image:url('./images/Blue Train Crossing the Green Viaduct.png') !important; }
+.packages-page .card-grid > article.info-card:nth-of-type(3) .card-image { --card-image:url('./images/Sigiriya Fortress at Golden Sunrise.png') !important; }
+.packages-page .card-grid > article.info-card:nth-of-type(4) .card-image { --card-image:url('./images/Golden Hour Leopard Safari.png') !important; }
+.packages-page .card-grid > article.info-card:nth-of-type(5) .card-image { --card-image:url('./images/Tropical Bay Paradise from Above.png.jpeg') !important; }
+.packages-page .card-grid > article.info-card:nth-of-type(6) .card-image { --card-image:url('./images/Golden Sunset Over Tropical Boat Cove.png') !important; }
 @media(max-width:850px) { .site-header { width:88%; } .site-nav { display:none; position:absolute; top:78px; left:6%; right:6%; z-index:30; padding:20px; background:white; border-radius:10px; box-shadow:0 10px 30px #17271c20; flex-direction:column; } .site-nav.open { display:flex; } .mobile-menu { display:block; } .page-wrap { width:88%; padding:65px 0; } .card-grid { grid-template-columns:repeat(2,1fr); } .split-section { grid-template-columns:1fr; padding:65px 6%; } .booking-page { background:var(--cream); } .booking-layout { width:88%; grid-template-columns:1fr; gap:40px; } .contact-strip { padding:50px 8%; display:block; } .contact-strip .btn { margin-top:22px; } }
 @media(max-width:560px) { .brand-logo { width:140px; } .brand-logo img { width:160px; } .sub-hero { padding:60px 7%; min-height:320px; } .section-heading { display:block; } .section-heading p { margin-top:20px; } .card-grid { grid-template-columns:1fr; } .form-card { padding:28px 22px; } .form-grid { grid-template-columns:1fr; } .field.full { grid-column:auto; } footer { flex-direction:column; align-items:center; gap:10px; } }

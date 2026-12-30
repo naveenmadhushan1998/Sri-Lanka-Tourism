@@ -33,3 +33,7 @@ function setupDemoForm() {
 setupMobileMenu();
 setBookingDefaults();
 setupDemoForm();
+
+if (document.title.startsWith('Tour Packages')) {
+    document.body.classList.add('packages-page');
+}
