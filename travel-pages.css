@@ -34,6 +34,9 @@ button, input, select, textarea { font:inherit; }
 .vehicle-card-image-prius { --card-image:url('./images/Toyota Prius.jpg') !important; }
 .vehicle-card-image-kdh { --card-image:url('./images/Toyota KDH Van.jpg') !important; }
 .vehicle-card-image-suv { --card-image:url('./images/Luxury SUV.jpg') !important; }
+.info-card:nth-child(1) .card-image { --card-image:url('./images/Toyota Prius.jpg') !important; }
+.info-card:nth-child(2) .card-image { --card-image:url('./images/Toyota KDH Van.jpg') !important; }
+.info-card:nth-child(3) .card-image { --card-image:url('./images/Luxury SUV.jpg') !important; }
 .card-image span { font-size:10px; letter-spacing:2px; }
 .card-body { padding:22px; }
 .card-body h3 { font-family:'Oswald',sans-serif; font-size:29px; font-weight:500; margin-bottom:8px; }
